@@ -3,70 +3,426 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Privacy Policy for 8tivity, a WhatsApp-based event coordination platform by Seiki Sakei LLP.">
 <title>Privacy Policy — 8tivity</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  body { font-family: Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #333; line-height: 1.7; }
-  h1 { color: #1A7A4A; border-bottom: 2px solid #1A7A4A; padding-bottom: 10px; }
-  h2 { color: #0F4D2E; margin-top: 30px; }
-  p { margin: 10px 0; }
-  .updated { color: #888; font-size: 14px; }
+  :root{
+    --green-deep:#0F4D2E;
+    --green:#1A7A4A;
+    --green-soft:#E8F5EE;
+    --ink:#1B2420;
+    --ink-soft:#5B6B63;
+    --line:#E3EAE5;
+    --paper:#FBFCFA;
+    --card:#FFFFFF;
+    --radius:14px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    -webkit-font-smoothing:antialiased;
+  }
+
+  /* ---------- Top band ---------- */
+  .topband{
+    background:linear-gradient(135deg,var(--green-deep) 0%, var(--green) 100%);
+    color:#fff;
+    padding:56px 24px 72px;
+  }
+  .topband-inner{
+    max-width:880px;
+    margin:0 auto;
+  }
+  .wordmark{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    font-weight:800;
+    font-size:22px;
+    letter-spacing:-0.01em;
+  }
+  .wordmark .dot{
+    width:9px;height:9px;border-radius:50%;
+    background:#fff;
+    box-shadow:0 0 0 4px rgba(255,255,255,0.18);
+  }
+  .tagline{
+    margin-top:6px;
+    font-size:13px;
+    color:rgba(255,255,255,0.75);
+    letter-spacing:.02em;
+  }
+  .topband h1{
+    font-size:clamp(28px,4vw,38px);
+    font-weight:800;
+    margin:34px 0 10px;
+    letter-spacing:-0.02em;
+  }
+  .topband p.lede{
+    font-size:15.5px;
+    line-height:1.7;
+    color:rgba(255,255,255,0.88);
+    max-width:560px;
+    margin:0;
+  }
+  .pill-row{
+    margin-top:22px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+  }
+  .pill{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    background:rgba(255,255,255,0.12);
+    border:1px solid rgba(255,255,255,0.22);
+    border-radius:999px;
+    padding:6px 14px;
+    font-size:12.5px;
+    font-weight:500;
+    color:#fff;
+  }
+
+  /* ---------- Layout ---------- */
+  .wrap{
+    max-width:880px;
+    margin:-40px auto 0;
+    padding:0 24px 80px;
+    position:relative;
+  }
+  .layout{
+    display:grid;
+    grid-template-columns:200px 1fr;
+    gap:36px;
+    align-items:start;
+  }
+  @media (max-width:720px){
+    .layout{grid-template-columns:1fr;}
+  }
+
+  /* ---------- TOC ---------- */
+  .toc{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:18px 16px;
+    position:sticky;
+    top:24px;
+    box-shadow:0 1px 2px rgba(15,77,46,0.04);
+  }
+  .toc-label{
+    font-size:11px;
+    font-weight:700;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    color:var(--ink-soft);
+    margin:0 0 10px 4px;
+  }
+  .toc a{
+    display:block;
+    font-size:13px;
+    color:var(--ink);
+    text-decoration:none;
+    padding:7px 8px;
+    border-radius:8px;
+    line-height:1.4;
+  }
+  .toc a:hover{ background:var(--green-soft); color:var(--green-deep); }
+  .toc span.n{
+    color:var(--green);
+    font-weight:700;
+    margin-right:6px;
+    font-size:12px;
+  }
+
+  /* ---------- Content card ---------- */
+  .content{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    box-shadow:0 1px 2px rgba(15,77,46,0.04);
+    overflow:hidden;
+  }
+  section.clause{
+    padding:30px 32px;
+    border-bottom:1px solid var(--line);
+    scroll-margin-top:24px;
+  }
+  section.clause:last-child{ border-bottom:none; }
+  .clause-head{
+    display:flex;
+    align-items:baseline;
+    gap:12px;
+    margin-bottom:12px;
+  }
+  .clause-num{
+    font-size:13px;
+    font-weight:700;
+    color:var(--green);
+    background:var(--green-soft);
+    border-radius:8px;
+    padding:3px 9px;
+    flex-shrink:0;
+  }
+  .clause h2{
+    font-size:17px;
+    font-weight:700;
+    margin:0;
+    letter-spacing:-0.01em;
+  }
+  .clause p{
+    font-size:14.5px;
+    line-height:1.75;
+    color:#384239;
+    margin:10px 0;
+  }
+  .clause ul{
+    margin:10px 0;
+    padding-left:0;
+    list-style:none;
+  }
+  .clause ul li{
+    font-size:14.5px;
+    line-height:1.7;
+    color:#384239;
+    padding:6px 0 6px 22px;
+    position:relative;
+  }
+  .clause ul li::before{
+    content:"";
+    position:absolute;
+    left:4px;
+    top:13px;
+    width:6px;height:6px;
+    border-radius:50%;
+    background:var(--green);
+  }
+  .clause strong{ color:var(--ink); font-weight:600; }
+  .clause a{ color:var(--green-deep); text-decoration:underline; }
+
+  table.services{
+    width:100%;
+    border-collapse:collapse;
+    margin:14px 0 6px;
+    font-size:13.5px;
+  }
+  table.services th{
+    text-align:left;
+    font-size:11.5px;
+    text-transform:uppercase;
+    letter-spacing:.04em;
+    color:var(--ink-soft);
+    padding:8px 10px;
+    border-bottom:1px solid var(--line);
+  }
+  table.services td{
+    padding:10px 10px;
+    border-bottom:1px solid var(--line);
+    color:#384239;
+  }
+  table.services td:first-child{ font-weight:600; color:var(--ink); white-space:nowrap; }
+
+  .note{
+    background:var(--green-soft);
+    border-left:3px solid var(--green);
+    border-radius:8px;
+    padding:12px 14px;
+    font-size:13.5px;
+    color:var(--green-deep);
+    margin:14px 0 0;
+  }
+
+  /* ---------- Footer ---------- */
+  footer{
+    max-width:880px;
+    margin:28px auto 0;
+    padding:0 24px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-between;
+    gap:12px;
+    font-size:12.5px;
+    color:var(--ink-soft);
+  }
+  footer .legal{ font-weight:600; color:var(--ink); }
+
+  /* ---------- Back to top ---------- */
+  .top-link{
+    display:inline-block;
+    margin-top:16px;
+    font-size:12.5px;
+    color:var(--green-deep);
+    text-decoration:none;
+    font-weight:600;
+  }
 </style>
 </head>
 <body>
 
-<h1>Privacy Policy</h1>
-<p class="updated">Last updated: June 2026</p>
+<div class="topband">
+  <div class="topband-inner">
+    <div class="wordmark"><span class="dot"></span>8tivity</div>
+    <div class="tagline">A product by Seiki Sakei LLP</div>
+    <h1>Privacy Policy</h1>
+    <p class="lede">How we collect, use, and protect your information when you create events, RSVP, and manage payments through 8tivity on WhatsApp.</p>
+    <div class="pill-row">
+      <span class="pill">Effective 1 June 2026</span>
+      <span class="pill">Operates on WhatsApp Business Platform</span>
+      <span class="pill">India</span>
+    </div>
+  </div>
+</div>
 
-<p>8tivity ("we", "our", or "us") operates a WhatsApp-based event coordination platform. This Privacy Policy explains how we collect, use, and protect information when you use our service.</p>
+<div class="wrap">
+  <div class="layout">
 
-<h2>1. Information We Collect</h2>
-<p>When you use 8tivity through WhatsApp, we collect:</p>
-<ul>
-  <li>Your name and WhatsApp phone number when you RSVP for an event</li>
-  <li>Payment screenshots you upload as part of the RSVP process</li>
-  <li>Event details entered by event organisers</li>
-</ul>
+    <nav class="toc">
+      <p class="toc-label">On this page</p>
+      <a href="#collect"><span class="n">01</span>Information We Collect</a>
+      <a href="#use"><span class="n">02</span>How We Use It</a>
+      <a href="#sharing"><span class="n">03</span>Data Sharing</a>
+      <a href="#retention"><span class="n">04</span>Data Retention</a>
+      <a href="#rights"><span class="n">05</span>Your Rights</a>
+      <a href="#security"><span class="n">06</span>Security</a>
+      <a href="#children"><span class="n">07</span>Children's Privacy</a>
+      <a href="#whatsapp"><span class="n">08</span>WhatsApp</a>
+      <a href="#changes"><span class="n">09</span>Policy Changes</a>
+      <a href="#law"><span class="n">10</span>Governing Law</a>
+      <a href="#contact"><span class="n">11</span>Contact</a>
+    </nav>
 
-<h2>2. How We Use Your Information</h2>
-<p>We use the information collected to:</p>
-<ul>
-  <li>Process and confirm your event RSVP</li>
-  <li>Communicate with you about your booking via WhatsApp</li>
-  <li>Allow event organisers to verify payment and manage participant lists</li>
-  <li>Generate confirmation codes for event entry</li>
-</ul>
+    <main class="content">
 
-<h2>3. Data Sharing</h2>
-<p>We do not sell your personal information to third parties. Your information is shared only with the event organiser for the specific event you register for.</p>
-<p>We use the following third-party services to operate the platform:</p>
-<ul>
-  <li><strong>Meta WhatsApp Business API</strong> — for message delivery</li>
-  <li><strong>Supabase</strong> — for secure data storage</li>
-</ul>
+      <section class="clause" id="collect">
+        <div class="clause-head">
+          <span class="clause-num">01</span>
+          <h2>Information We Collect</h2>
+        </div>
+        <p><strong>8tivity</strong> ("we", "our", "us") is a WhatsApp-native event coordination platform operated by <strong>Seiki Sakei LLP</strong>. This policy explains what we collect and why, when you use our service through WhatsApp.</p>
+        <p>When you create or RSVP for an event, we collect:</p>
+        <ul>
+          <li>Your name and WhatsApp phone number, provided when you RSVP for an event</li>
+          <li>Payment screenshots you upload as proof of payment during the RSVP process</li>
+          <li>Event details entered by event organisers, such as venue, date, fees, and capacity</li>
+        </ul>
+      </section>
 
-<h2>4. Data Retention</h2>
-<p>We retain your information for as long as necessary to manage the event you registered for. Payment screenshots are stored securely and deleted after the event is completed.</p>
+      <section class="clause" id="use">
+        <div class="clause-head">
+          <span class="clause-num">02</span>
+          <h2>How We Use Your Information</h2>
+        </div>
+        <p>We use the information we collect to:</p>
+        <ul>
+          <li>Process and confirm your event RSVP</li>
+          <li>Send you updates about your booking through WhatsApp</li>
+          <li>Allow event organisers to verify payments and manage participant lists</li>
+          <li>Generate a unique booking reference for event entry</li>
+        </ul>
+      </section>
 
-<h2>5. Your Rights</h2>
-<p>You have the right to:</p>
-<ul>
-  <li>Request access to the personal data we hold about you</li>
-  <li>Request deletion of your personal data</li>
-  <li>Opt out of future communications</li>
-</ul>
-<p>To exercise these rights, contact the event organiser directly through WhatsApp.</p>
+      <section class="clause" id="sharing">
+        <div class="clause-head">
+          <span class="clause-num">03</span>
+          <h2>Data Sharing</h2>
+        </div>
+        <p>We do not sell your personal information to third parties. Your information is shared only with the event organiser for the specific event you register for.</p>
+        <p>We rely on the following service providers to operate 8tivity:</p>
+        <table class="services">
+          <tr><th>Service</th><th>Purpose</th></tr>
+          <tr><td>Meta WhatsApp Business Platform</td><td>Delivering messages and conversational interactions</td></tr>
+          <tr><td>Supabase</td><td>Secure storage of event, participant, and payment data</td></tr>
+        </table>
+      </section>
 
-<h2>6. Security</h2>
-<p>We take reasonable measures to protect your personal information. Payment screenshots are stored in encrypted cloud storage and are only accessible to the event organiser.</p>
+      <section class="clause" id="retention">
+        <div class="clause-head">
+          <span class="clause-num">04</span>
+          <h2>Data Retention</h2>
+        </div>
+        <p>We retain your information for as long as necessary to manage the event you registered for. Payment screenshots are stored securely and removed once the event is completed and reconciled.</p>
+      </section>
 
-<h2>7. WhatsApp</h2>
-<p>Our service operates through WhatsApp. Your use of WhatsApp is also subject to Meta's Privacy Policy available at https://www.whatsapp.com/legal/privacy-policy.</p>
+      <section class="clause" id="rights">
+        <div class="clause-head">
+          <span class="clause-num">05</span>
+          <h2>Your Rights</h2>
+        </div>
+        <p>You have the right to:</p>
+        <ul>
+          <li>Request access to the personal data we hold about you</li>
+          <li>Request deletion of your personal data</li>
+          <li>Opt out of future communications related to a specific event</li>
+        </ul>
+        <p>To exercise any of these rights, contact the event organiser directly through WhatsApp.</p>
+      </section>
 
-<h2>8. Changes to This Policy</h2>
-<p>We may update this Privacy Policy from time to time. Changes will be reflected by updating the date at the top of this page.</p>
+      <section class="clause" id="security">
+        <div class="clause-head">
+          <span class="clause-num">06</span>
+          <h2>Security</h2>
+        </div>
+        <p>We take reasonable technical and organisational measures to protect your personal information. Payment screenshots are stored in encrypted cloud storage and are only accessible to the relevant event organiser.</p>
+      </section>
 
-<h2>9. Contact</h2>
-<p>If you have any questions about this Privacy Policy, please contact us through WhatsApp.</p>
+      <section class="clause" id="children">
+        <div class="clause-head">
+          <span class="clause-num">07</span>
+          <h2>Children's Privacy</h2>
+        </div>
+        <p>8tivity is intended for use by adults coordinating events. We do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, please contact us so we can remove it.</p>
+      </section>
+
+      <section class="clause" id="whatsapp">
+        <div class="clause-head">
+          <span class="clause-num">08</span>
+          <h2>WhatsApp</h2>
+        </div>
+        <p>8tivity operates entirely through WhatsApp. Your use of WhatsApp is also governed by Meta's own Privacy Policy, available at <a href="https://www.whatsapp.com/legal/privacy-policy" target="_blank" rel="noopener">whatsapp.com/legal/privacy-policy</a>.</p>
+        <div class="note">We do not control how WhatsApp itself handles your data outside of messages exchanged with 8tivity. Please review Meta's policy for details on WhatsApp's own data practices.</div>
+      </section>
+
+      <section class="clause" id="changes">
+        <div class="clause-head">
+          <span class="clause-num">09</span>
+          <h2>Changes to This Policy</h2>
+        </div>
+        <p>We may update this Privacy Policy from time to time to reflect changes in our practices or for legal reasons. Any changes will be reflected by updating the effective date at the top of this page.</p>
+      </section>
+
+      <section class="clause" id="law">
+        <div class="clause-head">
+          <span class="clause-num">10</span>
+          <h2>Governing Law</h2>
+        </div>
+        <p>This Privacy Policy is governed by the laws of India. <strong>8tivity is a product by Seiki Sakei LLP</strong>, and any disputes arising from this policy are subject to the jurisdiction of courts in India.</p>
+      </section>
+
+      <section class="clause" id="contact">
+        <div class="clause-head">
+          <span class="clause-num">11</span>
+          <h2>Contact</h2>
+        </div>
+        <p>If you have any questions about this Privacy Policy or how your information is handled, please reach out to us through WhatsApp via the event organiser, or through the 8tivity bot directly.</p>
+        <a class="top-link" href="#top">↑ Back to top</a>
+      </section>
+
+    </main>
+  </div>
+
+  <footer>
+    <div><span class="legal">8tivity</span> — a product by Seiki Sakei LLP</div>
+    <div>© 2026 Seiki Sakei LLP. All rights reserved.</div>
+  </footer>
+</div>
 
 </body>
 </html>
